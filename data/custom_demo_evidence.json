@@ -1,0 +1,73 @@
+{
+  "case_name": "CUSTOM_DEMO_ALL_RULES",
+  "memory": {
+    "processes": [
+      {
+        "pid": 6100,
+        "ppid": 2400,
+        "name": "EXCEL.EXE",
+        "path": "C:/Program Files/Microsoft Office/root/Office16/EXCEL.EXE",
+        "command_line": "EXCEL.EXE Q4_Invoice.xlsm",
+        "user": "demo-analyst",
+        "timestamp": "2026-10-12T09:15:00Z"
+      },
+      {
+        "pid": 6200,
+        "ppid": 6100,
+        "name": "powershell.exe",
+        "path": "C:/Windows/System32/WindowsPowerShell/v1.0/powershell.exe",
+        "command_line": "powershell.exe -NoProfile -EncodedCommand UABvAHcAZQByAFMAaABlAGwAbAA=",
+        "user": "demo-analyst",
+        "timestamp": "2026-10-12T09:15:04Z"
+      }
+    ],
+    "network": [
+      {
+        "pid": 6200,
+        "remote_ip": "198.51.100.42",
+        "remote_port": 8443,
+        "timestamp": "2026-10-12T09:15:08Z"
+      }
+    ],
+    "injected_regions": [
+      {
+        "pid": 6200,
+        "description": "Simulated unbacked RWX executable memory region (demo sample)",
+        "timestamp": "2026-10-12T09:15:10Z"
+      }
+    ]
+  },
+  "disk": {
+    "prefetch": [
+      {
+        "executable": "POWERSHELL.EXE",
+        "path": "C:/Windows/System32/WindowsPowerShell/v1.0/powershell.exe",
+        "timestamp": "2026-10-12T09:15:05Z"
+      }
+    ],
+    "scheduled_tasks": [],
+    "registry_run_keys": [
+      {
+        "key": "HKCU/Software/Microsoft/Windows/CurrentVersion/Run/InvoiceSync",
+        "value": "powershell.exe -NoProfile -EncodedCommand UABvAHcAZQByAFMAaABlAGwAbAA=",
+        "timestamp": "2026-10-12T09:15:20Z"
+      }
+    ],
+    "amcache": [
+      {
+        "name": "POWERSHELL.EXE",
+        "path": "C:/Windows/System32/WindowsPowerShell/v1.0/powershell.exe",
+        "sha1": "0000000000000000000000000000000000000000",
+        "timestamp": "2026-10-12T09:15:06Z"
+      }
+    ],
+    "event_logs": [
+      {
+        "event_id": 4688,
+        "channel": "Security",
+        "name": "Process creation audit note (synthetic)",
+        "timestamp": "2026-10-12T09:15:04Z"
+      }
+    ]
+  }
+}

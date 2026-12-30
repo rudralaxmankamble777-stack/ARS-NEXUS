@@ -1,0 +1,54 @@
+{
+  "case_name": "SIMULATED_LOTL_ATTACK",
+  "memory": {
+    "processes": [
+      {
+        "pid": 4100,
+        "ppid": 2200,
+        "name": "WINWORD.EXE",
+        "path": "C:/Program Files/Microsoft Office/root/Office16/WINWORD.EXE",
+        "command_line": "WINWORD.EXE report.docm",
+        "user": "demo-user",
+        "timestamp": "2026-10-09T10:00:00Z"
+      },
+      {
+        "pid": 4200,
+        "ppid": 4100,
+        "name": "powershell.exe",
+        "path": "C:/Windows/System32/WindowsPowerShell/v1.0/powershell.exe",
+        "command_line": "powershell.exe -EncodedCommand UABvAHcAZQByAFMAaABlAGwAbA==",
+        "user": "demo-user",
+        "timestamp": "2026-10-09T10:00:05Z"
+      }
+    ],
+    "network": [
+      {
+        "pid": 4200,
+        "remote_ip": "203.0.113.10",
+        "remote_port": 443,
+        "timestamp": "2026-10-09T10:00:10Z"
+      }
+    ],
+    "injected_regions": []
+  },
+  "disk": {
+    "prefetch": [
+      {
+        "executable": "POWERSHELL.EXE",
+        "path": "C:/Windows/System32/WindowsPowerShell/v1.0/powershell.exe",
+        "timestamp": "2026-10-09T10:00:06Z"
+      }
+    ],
+    "scheduled_tasks": [
+      {
+        "name": "OfficeTelemetryUpdater",
+        "command": "powershell.exe -EncodedCommand UABvAHcAZQByAFMAaABlAGwAbA==",
+        "user": "demo-user",
+        "timestamp": "2026-10-09T10:00:15Z"
+      }
+    ],
+    "registry_run_keys": [],
+    "amcache": [],
+    "event_logs": []
+  }
+}
